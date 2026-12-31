@@ -1,0 +1,6 @@
+gunicorn
+  
+Flask
+pytesseract
+Pillow
+googletrans
