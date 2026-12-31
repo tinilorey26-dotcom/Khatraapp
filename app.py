@@ -21,8 +21,11 @@ def verify_access():
     if token not in AUTHORIZED_KEYS.values():
         abort(403)
 
-database = []
-
+database = [] 
+@app.route('/')
+def home():
+    return "App is running!"
+    
 @app.route('/upload', methods=['POST'])
 def upload_file():
     verify_access()
